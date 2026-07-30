@@ -1,0 +1,15 @@
+
+
+a) arquivo resumo final -  entrega_TP1.txt: 
+- Texto livre de um paragráfo resumindo todos os trabalhos 
+- O que foi feito no trabalaho?
+
+
+
+
+
+
+
+b) arquivo relatório técnico - relatorio_tp1.pdf: 
+- Relatorio das atividades 
+- Onde iremos entregar cada tarefa
